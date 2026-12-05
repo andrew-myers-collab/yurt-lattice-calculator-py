@@ -1,0 +1,12 @@
+{
+  "wall": {},
+  "areas": null,
+  "checks": [
+    {
+      "id": "LAT001",
+      "severity": "error",
+      "message": "The door is as wide as the wall circumference."
+    }
+  ],
+  "disclaimer": "Planning aid only. This is not a structural design. Test a short drilled section before you drill all laths. Loads, anchors, fire, and local rules are for the builder to decide."
+}

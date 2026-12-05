@@ -1,0 +1,53 @@
+{
+  "d5000": {
+    "args": [],
+    "exit": 0,
+    "jsonExit": 0
+  },
+  "d3000-in": {
+    "args": [
+      "--units",
+      "in"
+    ],
+    "exit": 0,
+    "jsonExit": 0
+  },
+  "d7000": {
+    "args": [],
+    "exit": 0,
+    "jsonExit": 0
+  },
+  "bad-angle": {
+    "args": [],
+    "exit": 1,
+    "jsonExit": 1
+  },
+  "bad-door": {
+    "args": [],
+    "exit": 1,
+    "jsonExit": 1
+  },
+  "bad-pitch": {
+    "args": [],
+    "exit": 1,
+    "jsonExit": 1
+  },
+  "bad-spacing": {
+    "args": [],
+    "exit": 1,
+    "jsonExit": 1
+  },
+  "bad-stock": {
+    "args": [],
+    "exit": 1,
+    "jsonExit": 1
+  },
+  "d5000-in": {
+    "args": [
+      "--units",
+      "in"
+    ],
+    "exit": 0,
+    "jsonExit": 0
+  }
+}

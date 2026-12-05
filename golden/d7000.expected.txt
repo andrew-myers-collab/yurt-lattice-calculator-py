@@ -1,0 +1,28 @@
+Lattice wall: diameter 7000 mm, wall height 1600 mm, door 900 mm, 6 sections
+Lath: 2280 mm, 12 holes at 200 mm, crossing angle 90.9 deg, spacing 285 mm
+Per section: 32 pieces (14 full, 18 end), 144 pins; folded 2268 x 752 x 40 mm
+Cut list (all sections):
+  2280 mm x 84 (full)
+  2134 mm x 6 (end)
+  2080 mm x 6 (end)
+  1934 mm x 6 (end)
+  1880 mm x 6 (end)
+  1734 mm x 6 (end)
+  1680 mm x 6 (end)
+  1534 mm x 6 (end)
+  1480 mm x 6 (end)
+  1334 mm x 6 (end)
+  1280 mm x 6 (end)
+  1134 mm x 6 (end)
+  1080 mm x 6 (end)
+  934 mm x 6 (end)
+  880 mm x 6 (end)
+  734 mm x 6 (end)
+  680 mm x 6 (end)
+  534 mm x 6 (end)
+  480 mm x 6 (end)
+Stock: 144 boards of 2440 mm
+Checks: none     Floor 38.48 m2
+Info LAT010: 4 short pieces dropped per section.
+Info: 60 top V-crotches in the ring (roof planning only).
+This is a planning aid. Test a short section before you drill all laths.

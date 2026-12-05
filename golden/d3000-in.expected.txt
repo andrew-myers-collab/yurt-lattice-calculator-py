@@ -1,0 +1,18 @@
+Lattice wall: diameter 118.11 in, wall height 55.12 in, door 31.50 in, 2 sections
+Lath: 81.89 in, 11 holes at 7.87 in, crossing angle 95.4 deg, spacing 11.65 in
+Per section: 36 pieces (20 full, 16 end), 156 pins; folded 81.48 x 31.97 x 1.57 in
+Cut list (all sections):
+  81.89 in x 40 (full)
+  72.09 in x 4 (end)
+  66.14 in x 4 (end)
+  56.34 in x 4 (end)
+  50.39 in x 4 (end)
+  40.59 in x 4 (end)
+  34.65 in x 4 (end)
+  24.84 in x 4 (end)
+  18.90 in x 4 (end)
+Stock: 56 boards of 96.06 in
+Checks: none     Floor 7.07 m2
+Info LAT010: 4 short pieces dropped per section.
+Info: 26 top V-crotches in the ring (roof planning only).
+This is a planning aid. Test a short section before you drill all laths.

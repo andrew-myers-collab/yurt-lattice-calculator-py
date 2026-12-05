@@ -1,0 +1,3 @@
+Checks: 
+  LAT001 error: The door is as wide as the wall circumference.
+This is a planning aid. Test a short section before you drill all laths.

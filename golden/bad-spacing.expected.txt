@@ -1,0 +1,22 @@
+Lattice wall: diameter 5000 mm, wall height 2000 mm, door 900 mm, 4 sections
+Lath: 2880 mm, 8 holes at 400 mm, crossing angle 92.0 deg, spacing 576 mm
+Per section: 16 pieces (6 full, 10 end), 46 pins; folded 2876 x 425 x 40 mm
+Cut list (all sections):
+  2880 mm x 24 (full)
+  2745 mm x 4 (end)
+  2480 mm x 4 (end)
+  2345 mm x 4 (end)
+  2080 mm x 4 (end)
+  1945 mm x 4 (end)
+  1680 mm x 4 (end)
+  1545 mm x 4 (end)
+  1280 mm x 4 (end)
+  1145 mm x 4 (end)
+  880 mm x 4 (end)
+Stock: 32 boards of 2440 mm
+Checks:      Floor 19.63 m2
+  LAT004 error: Lath length 2880 mm is longer than the 2440 mm stock.
+  LAT005 warning: Lath spacing 576 mm is outside the common 200 to 350 mm range.
+Info LAT010: 4 short pieces dropped per section.
+Info: 16 top V-crotches in the ring (roof planning only).
+This is a planning aid. Test a short section before you drill all laths.

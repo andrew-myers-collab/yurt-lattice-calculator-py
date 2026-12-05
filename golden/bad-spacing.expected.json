@@ -1,0 +1,277 @@
+{
+  "fit": {
+    "holes": 8,
+    "lathLengthMm": 2880,
+    "crossAngleDeg": 92.03407373928265,
+    "halfAngleRad": 0.8031488053868657,
+    "spacingMm": 575.6370598661608,
+    "heightMm": 2000
+  },
+  "wall": {
+    "stripLengthMm": 14807.963267948966,
+    "sectionLengthMm": 3701.9908169872415,
+    "sections": 4,
+    "heightMm": 2000,
+    "lathLengthMm": 2880,
+    "pieces": [
+      {
+        "family": "A",
+        "index": -2,
+        "lengthMm": 1280.0000000000002,
+        "full": false,
+        "x0": 0,
+        "y0": 1111.111111111111,
+        "x1": 921.0192957858576,
+        "y1": 2000
+      },
+      {
+        "family": "A",
+        "index": -1,
+        "lengthMm": 2080,
+        "full": false,
+        "x0": 0,
+        "y0": 555.5555555555555,
+        "x1": 1496.6563556520184,
+        "y1": 2000
+      },
+      {
+        "family": "A",
+        "index": 0,
+        "lengthMm": 2880,
+        "full": true,
+        "x0": 0,
+        "y0": 0,
+        "x1": 2072.2934155181792,
+        "y1": 2000
+      },
+      {
+        "family": "A",
+        "index": 1,
+        "lengthMm": 2880,
+        "full": true,
+        "x0": 575.6370598661608,
+        "y0": 0,
+        "x1": 2647.93047538434,
+        "y1": 2000
+      },
+      {
+        "family": "B",
+        "index": 1,
+        "lengthMm": 880,
+        "full": false,
+        "x0": 0,
+        "y0": 611.1111111111111,
+        "x1": 633.200765852777,
+        "y1": 0
+      },
+      {
+        "family": "A",
+        "index": 2,
+        "lengthMm": 2880,
+        "full": true,
+        "x0": 1151.2741197323217,
+        "y0": 0,
+        "x1": 3223.567535250501,
+        "y1": 2000
+      },
+      {
+        "family": "B",
+        "index": 2,
+        "lengthMm": 1679.9999999999998,
+        "full": false,
+        "x0": 0,
+        "y0": 1166.6666666666665,
+        "x1": 1208.8378257189377,
+        "y1": 0
+      },
+      {
+        "family": "A",
+        "index": 3,
+        "lengthMm": 2744.8957339167523,
+        "full": false,
+        "x0": 1726.9111795984825,
+        "y0": 0,
+        "x1": 3701.9908169872415,
+        "y1": 1906.1775929977448
+      },
+      {
+        "family": "B",
+        "index": 3,
+        "lengthMm": 2479.9999999999995,
+        "full": false,
+        "x0": 0,
+        "y0": 1722.222222222222,
+        "x1": 1784.4748855850985,
+        "y1": 0
+      },
+      {
+        "family": "A",
+        "index": 4,
+        "lengthMm": 1944.8957339167525,
+        "full": false,
+        "x0": 2302.5482394646433,
+        "y0": 0,
+        "x1": 3701.9908169872415,
+        "y1": 1350.6220374421891
+      },
+      {
+        "family": "B",
+        "index": 4,
+        "lengthMm": 2880,
+        "full": true,
+        "x0": 287.8185299330803,
+        "y0": 2000,
+        "x1": 2360.1119454512595,
+        "y1": 0
+      },
+      {
+        "family": "A",
+        "index": 5,
+        "lengthMm": 1144.895733916753,
+        "full": false,
+        "x0": 2878.185299330804,
+        "y0": 0,
+        "x1": 3701.9908169872415,
+        "y1": 795.0664818866339
+      },
+      {
+        "family": "B",
+        "index": 5,
+        "lengthMm": 2880,
+        "full": true,
+        "x0": 863.4555897992409,
+        "y0": 2000,
+        "x1": 2935.74900531742,
+        "y1": 0
+      },
+      {
+        "family": "B",
+        "index": 6,
+        "lengthMm": 2880,
+        "full": true,
+        "x0": 1439.092649665402,
+        "y0": 2000,
+        "x1": 3511.386065183581,
+        "y1": 0
+      },
+      {
+        "family": "B",
+        "index": 7,
+        "lengthMm": 2344.8957339167523,
+        "full": false,
+        "x0": 2014.729709531563,
+        "y0": 2000,
+        "x1": 3701.9908169872415,
+        "y1": 371.6001847800332
+      },
+      {
+        "family": "B",
+        "index": 8,
+        "lengthMm": 1544.8957339167532,
+        "full": false,
+        "x0": 2590.366769397723,
+        "y0": 2000,
+        "x1": 3701.9908169872415,
+        "y1": 927.1557403355881
+      }
+    ],
+    "droppedCount": 4,
+    "pinsPerSection": 46,
+    "pinsTotal": 184,
+    "topCrotches": 16
+  },
+  "cut": {
+    "items": [
+      {
+        "lengthMm": 2880,
+        "qty": 24,
+        "kind": "full"
+      },
+      {
+        "lengthMm": 2745,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 2480,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 2345,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 2080,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 1945,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 1680,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 1545,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 1280,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 1145,
+        "qty": 4,
+        "kind": "end"
+      },
+      {
+        "lengthMm": 880,
+        "qty": 4,
+        "kind": "end"
+      }
+    ],
+    "stockBoards": 32,
+    "stockLengthMm": 2440,
+    "kerfMm": 3,
+    "totalLengthMm": 141617.91467833507,
+    "wasteMm": -63537.91467833507,
+    "oversizeCount": 32
+  },
+  "folded": {
+    "sectionLathPairs": 7,
+    "depthMm": 40,
+    "alphaMinDeg": 5.739170477266787,
+    "heightMm": 2876.3886905577583,
+    "lengthMm": 424.5323325072641
+  },
+  "areas": {
+    "floorM2": 19.634954084936208,
+    "wallM2": 29.615926535897934
+  },
+  "checks": [
+    {
+      "id": "LAT004",
+      "severity": "error",
+      "message": "Lath length 2880 mm is longer than the 2440 mm stock."
+    },
+    {
+      "id": "LAT005",
+      "severity": "warning",
+      "message": "Lath spacing 576 mm is outside the common 200 to 350 mm range."
+    },
+    {
+      "id": "LAT010",
+      "severity": "info",
+      "message": "4 short pieces dropped per section."
+    }
+  ],
+  "disclaimer": "Planning aid only. This is not a structural design. Test a short drilled section before you drill all laths. Loads, anchors, fire, and local rules are for the builder to decide."
+}
