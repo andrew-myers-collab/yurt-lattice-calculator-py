@@ -1,5 +1,7 @@
 # yurt-lattice-calculator-py
 
+[![ci](https://github.com/andrew-myers-collab/yurt-lattice-calculator-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/yurt-lattice-calculator-py/actions/workflows/ci.yml)
+
 > **Planning aid only.** This is not a structural design. Test a short drilled section before you drill all laths. Loads, anchors, fire, and local rules are for the builder to decide.
 
 ## Problem
